@@ -36,7 +36,7 @@ def export_results(data: list, fmt: str, output_file: str = None):
 
 def main():
     parser = argparse.ArgumentParser(description="Security Sanity Checker CLI Tool")
-    subparsers = parser.add_parser_subparsers(dest="command", help="Module to run")
+    subparsers = parser.add_subparsers(dest="command", help="Module to run")
 
     # Password sub-command
     pwd_parser = subparsers.add_parser("password", help="Check password strength")
